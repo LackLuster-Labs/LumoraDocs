@@ -1,0 +1,15 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #5636a1;
+  --accent: oklch(74.51% 0.167 183.61);
+  --neutral: #2a323c;
+  --neutral-content: #A6ADBB;
+  --base-100: #191a28;
+  --base-200: #151529;
+  --base-300: #0e101c;
+  --base-content: #A6ADBB;
+  --info: #17a2b8;
+  --success: #28a745;
+  --warning: #f0ad4e;
+  --error: #dc3545;
+}

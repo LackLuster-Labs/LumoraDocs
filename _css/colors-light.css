@@ -1,0 +1,16 @@
+:root {
+  --primary: #5865F2;
+  --secondary: #7854d3;
+  --accent: #f68067;
+  --neutral: #333c4d;
+  --neutral-content: #f9fafb;
+  --base-100: #f4f6fa;
+  --base-200: #e5e9f4;
+  --base-300: #dae5ff;
+  --base-content: #333c4d;
+  --info: #17a2b8;
+  --success: #28a745;
+  --warning: #f0ad4e;
+  --error: #dc3545;
+}
+

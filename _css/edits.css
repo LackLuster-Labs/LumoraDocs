@@ -1,0 +1,27 @@
+/* Sidebar
+  move pages to the right
+  add external link indicator
+*/
+
+.sidebar-nav ul li p {
+  margin-bottom: 4px;
+}
+
+.sidebar-nav ul li a {
+  margin-left: 10px;
+}
+
+.sidebar-nav ul li a[href^="http://"]:after,
+.sidebar-nav ul li a[href^="https://"]:after {
+  /* Ensure the arrow is treated as a block element for sizing */
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-left: 1px;
+  margin-bottom: -3px;
+  /* needs to be set because otherwise arrow doesn't show */
+  content: ''; 
+  background-color: var(--sidebar-nav-link-color);
+  mask: url("data:image/svg+xml;utf8,<svg width='15' height='15' xmlns='http://www.w3.org/2000/svg'><path d='M 5 1 H 14 V 10 M 14 1 L 3 12' fill='transparent' stroke='red' stroke-width='0.07em' /> </svg>") no-repeat 50% 50%;
+}
+
