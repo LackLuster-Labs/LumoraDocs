@@ -186,6 +186,28 @@ ToC
   }
 }
 
-/* aside.toc-nav {
-	right: -1% !important;
+aside.toc-nav {
+	/* right: -1% !important; */
+  max-height: 85%;
+}
+
+/* 
+Navbar
+  content padding top
+  align content
+  hover
+*/
+/* 
+.app-nav {
+  text-align: center;
+  padding-top: 0.5em;
+  padding-left: 70px;
+}
+
+.app-nav ul li a:hover {
+  color: var(--secondary);
+}
+
+.app-nav:not(:empty) ~ main .markdown-section {
+  padding-top: 5em;
 } */

@@ -6,6 +6,7 @@ window.$docsify = {
     // routerMode: 'history',
     auto2top: true,
     loadSidebar: true,
+    // loadNavbar: true,
     logo: '//www.lumoravr.com/long-logo.svg',
     formatUpdated: '{YYYY}-{MM}-{DD} {HH}:{mm}',
     alias: {
