@@ -5,7 +5,7 @@ function siteWrapperPlugin(hook, vm) {
     '<footer style="text-align: center; padding-top: 40px;">',
     'LackLuster-Labs &copy; 2026',
     "<br/>",
-    `Made with <span style="color: lightcoral">❤</span> by <a href="https://github.com/LackLuster-Labs" target="_blank">@LackLuster-Labs</a> and <a href="${$docsify.repo}graphs/contributors" target="_blank">Helpers</a>`,
+    `Made with <span style="color: var(--secondary)">❤</span> by <a href="https://github.com/LackLuster-Labs" target="_blank">@LackLuster-Labs</a> and <a href="${$docsify.repo}graphs/contributors" target="_blank">Helpers</a>`,
     "</footer>",
   ].join("");
 
