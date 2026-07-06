@@ -1,1 +1,1 @@
-- [Legal](/legal/README.md)
+# Currently not in use. Placeholder file.
