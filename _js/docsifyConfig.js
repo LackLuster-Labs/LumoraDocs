@@ -7,7 +7,7 @@ window.$docsify = {
     auto2top: true,
     loadSidebar: true,
     // loadNavbar: true,
-    logo: '//www.lumoravr.com/long-logo.svg',
+    logo: 'https://www.lumoravr.com/long-logo.svg',
     formatUpdated: '{YYYY}-{MM}-{DD} {HH}:{mm}',
     alias: {
         '/.*/_sidebar.md': '/_sidebar.md',
