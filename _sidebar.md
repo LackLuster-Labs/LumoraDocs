@@ -3,6 +3,7 @@
 - **Legal**
   - [Docs Licensing](/LICENSE.md)
   - [Project Licensing](/legal/code.md)
+  - [Contributor License Agreement](/legal/cla.md)
   - [Terms of Service](https://www.lumoravr.com/terms)
   - [Privacy Policy](https://www.lumoravr.com/privacy)
   - [End User License Agreement](https://www.lumoravr.com/eula)
