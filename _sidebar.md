@@ -1,9 +1,9 @@
 - DEVELOPMENT
   - [Godot patches](DEVELOPMENT/godot-patches.md)
   - [Translations](DEVELOPMENT/translations.md)
-- legal
-  - [cla](legal/cla.md)
-  - [code](legal/code.md)
+- LEGAL
+  - [cla](LEGAL/cla.md)
+  - [code](LEGAL/code.md)
   - [Terms of Service](https://www.lumoravr.com/terms)
   - [Privacy Policy](https://www.lumoravr.com/privacy)
   - [End User License Agreement](https://www.lumoravr.com/eula)
