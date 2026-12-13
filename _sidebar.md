@@ -1,9 +1,12 @@
-- DEVELOPMENT
+- **⚙️ Development**
   - [Godot patches](DEVELOPMENT/godot-patches.md)
   - [Translations](DEVELOPMENT/translations.md)
-- LEGAL
-  - [cla](LEGAL/cla.md)
-  - [code](LEGAL/code.md)
+- **🏛️ Legal**
+  - [AI Disclosure](LEGAL/ai.md)
+  - [Contributor License Agreement](LEGAL/cla.md)
+  - [Contributor Covenant Code of Conduct](LEGAL/coc.md)
+  - [LumoraVR License](LEGAL/code.md)
+  - [Third-Party Notices](LEGAL/third-party-notices.md)
   - [Terms of Service](https://www.lumoravr.com/terms)
   - [Privacy Policy](https://www.lumoravr.com/privacy)
   - [End User License Agreement](https://www.lumoravr.com/eula)
